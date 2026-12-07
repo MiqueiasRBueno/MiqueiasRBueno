@@ -18,7 +18,7 @@ Sou estudante de tecnologia com foco em construir uma **base sólida em Lógica 
 * **Python Básico (40h)** — Escola do Futuro de Goiás (EFG)
 * **Python 3 — Mundos 1, 2 e 3** — Curso em Vídeo (Gustavo Guanabara)
 * **Visualização e Manipulação de Dados (40h)**
-* **Lógica de Programação EAD (80h)**
+* **Lógica de Programação EAD AKCIT-UFG (40h)**
 
 ---
 
