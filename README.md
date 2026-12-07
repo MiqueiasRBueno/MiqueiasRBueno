@@ -43,4 +43,4 @@ Sou estudante de tecnologia com foco em construir uma **base sólida em Lógica 
 
 ### 📫 Onde me encontrar
 
-[![LinkedIn](https://shields.io)](https://linkedin.com)
+[![LinkedIn](https://shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/miquéias-ricardo-bueno-b9995b454)
