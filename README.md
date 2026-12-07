@@ -1,16 +1,46 @@
-## Hi there 👋
+## Olá! Eu sou o Miquéias 👋
 
-<!--
-**MiqueiasRBueno/MiqueiasRBueno** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou estudante de tecnologia com foco em construir uma **base sólida em Lógica de Programação, Python e Análise de Dados**. Atualmente dedico meus estudos à prática constante de algoritmos, resolução de problemas e manipulação de dados.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 O que estou estudando e praticando
+
+* 🐍 **Python:** Estruturas condicionais, laços de repetição, listas, tuplas, dicionários, funções e modularização.
+* 🧠 **Lógica de Programação:** Resolução de problemas algorítmicos no **beecrowd**, **Hyperskill** e exercícios do livro *Introdução à Programação com Python* (Nilo Ney).
+* 📊 **Dados:** Manipulação, limpeza e visualização de dados com Python.
+
+---
+
+### 📚 Formação e Cursos
+
+* **Lógica de Programação (40h)** — Escola do Futuro de Goiás (EFG)
+* **Python Básico (40h)** — Escola do Futuro de Goiás (EFG)
+* **Python 3 — Mundos 1, 2 e 3** — Curso em Vídeo (Gustavo Guanabara)
+* **Visualização e Manipulação de Dados (40h)**
+* **Lógica de Programação EAD (80h)**
+
+---
+
+### 🛠️ Tecnologias e Ferramentas
+
+![Python](https://shields.io)
+![Git](https://shields.io)
+![GitHub](https://shields.io)
+![VS Code](https://shields.io)
+
+---
+
+### 📌 Repositórios em Destaque
+
+* [**pythoncursoemvideo**](https://github.com) — Exercícios resolvidos dos Mundos 1, 2 e 3 de Python.
+* [**exer_beecrowd**](https://github.com) — Soluções de desafios de lógica na plataforma beecrowd.
+* [**Logica-de-Programacao**](https://github.com) — Materiais e práticas de algoritmos em Python.
+* [**basico_Python_EFG**](https://github.com) — Atividades desenvolvidas na Escola do Futuro de Goiás.
+* [**introducao_a_programacao**](https://github.com) — Estudos baseados no livro de Nilo Ney Coutinho Menezes.
+
+---
+
+### 📫 Onde me encontrar
+
+[![LinkedIn](https://shields.io)](https://linkedin.com)
